@@ -1,0 +1,5 @@
+C:\Users\%username%\AppData\Local\Python\bin\python.exe -m pip install pyinstaller
+
+C:\Users\%username%\AppData\Local\Python\bin\python.exe -m PyInstaller --onefile --windowed barrien_iso_generator.py
+
+C:\Users\%username%\AppData\Local\Python\bin\python.exe -m PyInstaller --onefile --windowed <path to the .py file>
